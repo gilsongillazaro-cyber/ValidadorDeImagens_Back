@@ -1,0 +1,5 @@
+node_modules
+key
+key/google-key.json
+.env
+google-key.json
